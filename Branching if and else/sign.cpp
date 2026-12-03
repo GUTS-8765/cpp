@@ -2,7 +2,7 @@
 int main()
 {
     int number;
-    std::cout << "enter an integer";
+    std::cout << "enter an integer: ";
     std::cin >> number;
 
     if (number > 0) {
