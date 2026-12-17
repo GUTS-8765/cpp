@@ -2,14 +2,15 @@
 
 int main()
 {
-	std::cout << "=== Terminal cinema hall ===" << std::endl;
+    std::cout << "=== Terminal cinema hall ===" << std::endl;
 
-	int total = 0;
-	int sold = 0;
-	bool work = true;
+    int total = 0;    
+    int sold = 0;    
+    bool work = true; 
+
     const int PIN = 2026;
     bool entered = false;
-    
+
     for (int attempt = 1; attempt <= 3; attempt = attempt + 1)
     {
         std::cout << "PIN code (attempt " << attempt << " of 3): ";
@@ -37,14 +38,14 @@ int main()
         std::cout << "2 - plan hall" << std::endl;
         std::cout << "3 - session results" << std::endl;
         std::cout << "0 - exit" << std::endl;
-        std::cout << "Comand's: ";
+        std::cout << "Command: ";
         int cmd;
         std::cin >> cmd;
 
         switch (cmd)
         {
         case 1:
-        {
+        { 
             int kind;
             do
             {
@@ -63,8 +64,6 @@ int main()
             std::cout << "Ticket sold: " << price << " RUB." << std::endl;
             break;
         }
-            std::cout << "[placeholder: sale]" << std::endl;
-            break;
         case 2:
         {
             for (int row = 1; row <= 5; row = row + 1)
@@ -72,22 +71,14 @@ int main()
                 std::cout << "Row " << row << ": ";
                 for (int seat = 1; seat <= 8; seat = seat + 1)
                 {
-                    std::cout << "О ";
+                    std::cout << "O ";
                 }
                 std::cout << std::endl;
             }
             break;
-
         }
-            std::cout << "[placeholder: floor plan]" << std::endl;
-            break;
-        case 3:
-        {
-            std::cout << "Seats sold: " << sold << ", revenue: "
-                << total << " RUB" << std::endl;
-            break;
-        }
-            std::cout << "[placeholder: summary]" << std::endl;
+        case 3:   
+            std::cout << "Seats sold: " << sold << ", revenue: " << total << " RUB." << std::endl;
             break;
         case 0:
             work = false;
@@ -97,6 +88,7 @@ int main()
             break;
         }
     } while (work);
-     std::cout << "Shift closed. See you later!" << std::endl;
+
+    std::cout << "Shift closed. See you later!" << std::endl;
     return 0;
 }
