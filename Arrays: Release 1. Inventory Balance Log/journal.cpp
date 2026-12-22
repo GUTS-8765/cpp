@@ -1,5 +1,4 @@
 #include <iostream>
-
 int main() {
     int stock[7] = {};
     for (int i = 0; i < 7; ++i) {
